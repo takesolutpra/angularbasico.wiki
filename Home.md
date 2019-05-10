@@ -37,3 +37,12 @@ ng generate component pages/about --spec=false
 
 Para conocer que acciones se van a ejecutar --dry-run
 ng generate component pages/about --spec=false --dry-run
+
+Crear un componente para registrar personas
+ng generate component pages/registro --spec=false 
+
+Crear un componente Home
+ng generate component pages/home --spec=false 
+
+**Rutas**
+
