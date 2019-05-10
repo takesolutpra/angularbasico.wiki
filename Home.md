@@ -94,6 +94,12 @@ https://getbootstrap.com/docs/4.0/components/list-group/
 **Formularios**
 Importar un formulario desde: https://getbootstrap.com/docs/4.1/components/forms/
 
+Importar: 
+import { FormsModule } from '@angular/forms';
+en el archivo app.module.ts
+
+Consulte los helpers:
+http://js.nicdn.de/bootstrap/formhelpers/docs/phone.html
 
 
 
