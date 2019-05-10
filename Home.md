@@ -8,7 +8,6 @@ Los temas se eligen por ser cosas comunes en muchas de las aplicaciones de IONIC
 * Enviar información entre componentes
 * Navegación mediante el RouterModule
 * Módulos en Angular
-* LazyLoad
 * Servicios
 * Consumo de APIS
 * Estructura del proyecto de Angular
@@ -66,3 +65,32 @@ Crear un componente para administrar el menu
 ng g c components/menu
 
 Editar el archivo menu.component.html y pegar un menu de Bootstrap: https://getbootstrap.com/docs/4.0/components/navbar/
+
+**Servicios**
+
+Se utilizan para escribir la lógica (Código) que puede ser compartido por cualquier componente de la aplicación, se usa generalmente para el consumo de datos desde una api o el back end de otro sistema.
+
+Crear un servicio:
+ng g s services/servicios --spec=false
+
+
+// --spec==false se usa para no generar el archivo de pruebas
+
+Abrir el archivo services/servicios.service.ts
+
+Para usar servicios que consumen apis debe importarse el HttpClienteModule en el archivo app.module.ts
+
+import {HttpClienteModule} from '@angular/common/http';
+e incluirlo en los imports
+
+Crear un componente movies para mostrar allí las películas que se van a consumir
+ng generate component pages/movies --spec=false 
+incluir la ruta en al archivo app-routing.modules.ts
+Abrir el componente
+
+Importar el html de una lista usando bootstrap
+https://getbootstrap.com/docs/4.0/components/list-group/
+
+
+
+
