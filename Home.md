@@ -10,8 +10,7 @@ Los temas se eligen por ser cosas comunes en muchas de las aplicaciones de IONIC
 * Módulos en Angular
 * Servicios
 * Consumo de APIS
-* Estructura del proyecto de Angular
-* Uso de servicios de forma global
+* Formularios
 
 **Crear un proyecto en angular**
 Desde la terminal de comandos digitar:
@@ -90,6 +89,11 @@ Abrir el componente
 
 Importar el html de una lista usando bootstrap
 https://getbootstrap.com/docs/4.0/components/list-group/
+
+
+**Formularios**
+Importar un formulario desde: https://getbootstrap.com/docs/4.1/components/forms/
+
 
 
 
