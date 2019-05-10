@@ -19,6 +19,13 @@ Desde la terminal de comandos digitar:
 ng new tallerangular
 
 Al terminar deben:
-* Ir a la carpeta del proyecto
-* Abrir la carpeta del proyecto con el editor
-* ejecutar el proyecto con: ng serve -o
+* Ir a la carpeta del proyecto: cd tallerangular
+* Abrir la carpeta del proyecto con el editor del proyecto (Visual studio code)
+* ejecutar el proyecto con: ng serve -o 
+
+El parámetro -o abre el navegador
+
+Obtener bootstrap:
+
+https://getbootstrap.com/docs/4.3/getting-started/introduction/
+
