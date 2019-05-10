@@ -46,3 +46,12 @@ ng generate component pages/home --spec=false
 
 **Rutas**
 
+Editar el archivo: app-routing.module.ts
+Agregar las rutas de los componentes
+
+const routes: Routes = [
+  {
+    path: 'home',
+    component: HomeComponent
+  }
+];
