@@ -59,3 +59,10 @@ const routes: Routes = [
     component: HomeComponent
   }
 ];
+
+**Menu y navegación**
+Crear un componente para administrar el menu
+
+ng g c components/menu
+
+Editar el archivo menu.component.html y pegar un menu de Bootstrap: https://getbootstrap.com/docs/4.0/components/navbar/
