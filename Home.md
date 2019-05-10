@@ -46,6 +46,10 @@ ng generate component pages/home --spec=false
 
 **Rutas**
 
+Las aplicaciones Angular se componen de un conjuntos de páginas enrutadas en el propio navegador. Por esto se conocen como SPA, Single Page Applications. Estas apps liberan al servidor de una parte del trabajo, reducen la cantidad de llamadas y mejoran la percepción de velocidad.
+
+Se ce necesario para navegar en los componentes creados incorporarlos en el archivo de rutas.
+
 Editar el archivo: app-routing.module.ts
 Agregar las rutas de los componentes
 
