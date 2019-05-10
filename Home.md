@@ -29,3 +29,5 @@ Obtener bootstrap:
 
 https://getbootstrap.com/docs/4.3/getting-started/introduction/
 
+**Componentes:**
+Los componentes son como el bloque básico de construcción en una aplicación Angular. Los componentes son definidos usando el decorador @component. Un componente tiene un selector, template, style y otras propiedades, usando el que especifican los metadatos requeridos para procesar el componente.
